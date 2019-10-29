@@ -49,4 +49,4 @@
 | `author_id`   | integer   | not null,indexed      |
 | `business_id` | integer   | not null,indexed      |
 | `body`        | text      | not null              |
-| `rating`      | `integer` | not null              |
+| `rating`      | integer   | not null              |
