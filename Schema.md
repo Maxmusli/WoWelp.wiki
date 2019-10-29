@@ -46,7 +46,7 @@
 | column name   | data type | details               |
 |:---------------|:-----------:|:-----------------------|
 | `id`          | integer   | not null, primary key |
-| `author_id`   | integer   | not null, indexed      |
-| `business_id` | integer   | not null, indexed      |
+| `author_id`   | integer   | not null, foreign key |
+| `business_id` | integer   | not null, foreign key      |
 | `body`        | text      | not null              |
 | `rating`      | integer   | not null              |
