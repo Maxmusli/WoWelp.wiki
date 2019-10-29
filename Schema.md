@@ -46,7 +46,10 @@
 | column name   | data type | details               |
 |:---------------|:-----------:|:-----------------------|
 | `id`          | integer   | not null, primary key |
-| `author_id`   | integer   | not null, foreign key |
-| `business_id` | integer   | not null, foreign key      |
+| `author_id`   | integer   | not null, indexed, foreign key |
+| `business_id` | integer   | not null, indexed, foreign key      |
 | `body`        | text      | not null              |
 | `rating`      | integer   | not null              |
+
+* `author_id` references `users`
+* `business_id` references `businesses`
