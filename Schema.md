@@ -28,6 +28,7 @@
 | `zipcode`       |  integer  | not null                |
 | `category`      |   string  | not null                |
 | `sub_category`  |   string  | not null                |
+| `description`   |   string  | not null                |
 | `business_hour` |   string  | not null                |
 | `latitude`      |   float   | not null                |
 | `longitude`     |   float   | not null                |
@@ -39,3 +40,13 @@
 | `updated_by`    |  datetime | not null                |
 
 * index on `name`, `address`, uniqueness: true
+
+## reviews
+
+| column name   | data type | details               |
+|:---------------|:-----------:|:-----------------------|
+| `id`          | integer   | not null, primary key |
+| `author_id`   | integer   | not null,indexed      |
+| `business_id` | integer   | not null,indexed      |
+| `body`        | text      | not null              |
+| `rating`      | `integer` | not null              |
