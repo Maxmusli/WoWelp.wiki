@@ -5,11 +5,11 @@ Welcome to my full stack project wiki!
 ## `users`
 
 | column name  | data type | details |
-|-------------------|-----------|---------|
-|  `id` |  |  |
-|  `username` |  |  |
-|  `email` |  |  |
-|  `password_digest` |  |  |
-|  `session_token` |  |  |
-|  `created_by` |  |  |
-|  `updated_by` |  |  |
+|-------------------|:---------:|-------------------------|
+| `id` | integer | not null,primary key |
+| `username` | string | not null,indexed,unique |
+| `email` | string | not null,indexed,unique |
+| `password_digest` | string | not null |
+| `session_token` | string | not null,indexed,unique |
+| `created_by` | datetime | not null |
+| `updated_by` | datetime | not null |
