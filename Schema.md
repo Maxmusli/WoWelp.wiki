@@ -32,7 +32,7 @@
 | `business_hour` |   string  | not null                |
 | `latitude`      |   float   | not null                |
 | `longitude`     |   float   | not null                |
-| `phone_number`  |  integer  | not null                |
+| `phone_number`  |   string  | not null                |
 | `parking`       |   string  | not null                |
 | `take_out`      |   string  | not null                |
 | `reservation`   |   string  | not null                |
