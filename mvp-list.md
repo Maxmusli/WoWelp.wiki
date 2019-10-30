@@ -24,8 +24,15 @@ WoWelp, a Yelp clone, is a web application that allows users to look up business
 
 ## 5. Search & Filter (2 days)
 
+* User can search for businesses
+* User can filter businesses with categories
+
 ## 6. User Profile (2 days)
 
+* User has a profile page of their own reviews
+
 ## 7. Map (2 days)
+
+* Map is add to b
 
 ## 8. Production README (1 day)
