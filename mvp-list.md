@@ -4,6 +4,8 @@ WoWelp, a Yelp clone, is a web application that allows users to look up business
 
 ## 1. Host on Heroku 
 
+* test
+
 ## 2. New account creation, login, and guest/demo login (2 days)
 
 ## 3. Business Page (2 days)
