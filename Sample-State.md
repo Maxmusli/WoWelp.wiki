@@ -81,36 +81,36 @@
     reviews: {
       1: {
         id: 1,
-        author_id: 1,
-        business_id: 1,
+        authorId: 1,
+        businessId: 1,
         body: "I come here every friday night and this is where I host the Dundies every year."
         rating: 4.5
       },
       2: {
         id: 2,
-        author_id: 1,
-        business_id: 2,
+        authorId: 1,
+        businessId: 2,
         body: "I liked this place until a waiter (HIS NAME IS JIM) stole my joke"
         rating: 2.0
       },
       3: {
         id: 3
-        author_id: 2
-        business_id: 1
+        authorId: 2
+        businessId: 1
         body: "I only come to this place with Michael. And I give a 4 star because of Michael."
         rating: 4.0
       },
       4: {
         id: 4,
-        author_id: 2,
-        business_id: 2,
+        authorId: 2,
+        businessId: 2,
         body: "Worst restaurant in town. Their hotdog is the worst."
         rating: 1.0
       },
       5: {
         id: 5,
-        author_id: 2
-        business_id: 3
+        authorId: 2
+        businessId: 3
         body: "Not bad. I wish they could use ingrediants from the Schrute Farm."
         rating: 3.0
       }
