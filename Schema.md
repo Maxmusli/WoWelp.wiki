@@ -36,6 +36,7 @@
 | `parking`       |   string  | not null                |
 | `take_out`      |   string  | not null                |
 | `reservation`   |   string  | not null                |
+| `price_range`   |   string  | not null                |
 | `created_by`    |  datetime | not null                |
 | `updated_by`    |  datetime | not null                |
 
