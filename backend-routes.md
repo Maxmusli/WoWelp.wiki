@@ -6,9 +6,16 @@
 
 ## API Endpoints
 
-### users
+## `users`
 
 * `GET` `/api/users` - returns the user information with matching id
 * `POST` `/api/users` - sign up
 
-### session
+## `session`
+
+* `POST` `/api/session` - log in
+* `DELETE` `/api/session` - log out
+
+## `businesses`
+
+## `reviews`
