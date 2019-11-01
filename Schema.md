@@ -42,7 +42,7 @@
 
 * index on `name`, `address`, uniqueness: true
 
-## reviews
+## `reviews`
 
 | column name   | data type | details               |
 |:---------------|:-----------:|:-----------------------|
