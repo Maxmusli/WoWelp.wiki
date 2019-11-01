@@ -18,4 +18,7 @@
 
 ## `businesses`
 
+* `GET` `/api/chirps` - returns relevant businesses (filtered by categories/subcategories/zipcode)
+* 
+
 ## `reviews`
