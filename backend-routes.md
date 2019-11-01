@@ -19,6 +19,9 @@
 ## `businesses`
 
 * `GET` `/api/chirps` - returns relevant businesses (filtered by categories/subcategories/zipcode)
-* 
+* `GET` `/api/chirps/:id` - returns business page 
+* `POST` `/api/chirps` - creates a business page
+* `PATCH` `/api/chirps/:id` - edit a business page
+* `DELETE` `/api/chirps/:id` - remove a business page
 
 ## `reviews`
