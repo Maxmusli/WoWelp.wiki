@@ -18,10 +18,13 @@
 
 ## `businesses`
 
-* `GET` `/api/chirps` - returns relevant businesses (filtered by categories/subcategories/zipcode)
-* `GET` `/api/chirps/:id` - returns business page 
-* `POST` `/api/chirps` - creates a business page
-* `PATCH` `/api/chirps/:id` - edit a business page
-* `DELETE` `/api/chirps/:id` - remove a business page
+* `GET` `/api/businesses` - returns relevant businesses (filtered by categories/subcategories/zipcode)
+* `GET` `/api/businesses/:id` - returns business page 
+* `POST` `/api/businesses` - creates a business page
+* `PATCH` `/api/businesses/:id` - edit a business page
+* `DELETE` `/api/businesses/:id` - remove a business page
 
 ## `reviews`
+
+* `POST` `/api/businesses/:business_id/reviewes` - post a review on business page
+* `DELETE` `/api/businesses/:business_id/reviewes` - delete a review on business page
