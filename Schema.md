@@ -10,7 +10,6 @@
 | `email`           |   string  | not null, indexed, unique |
 | `password_digest` |   string  | not null                |
 | `session_token`   |   string  | not null, indexed, unique |
-| `zipcode`         |  integer  | not null                |
 | `created_by`      |  datetime | not null                |
 | `updated_by`      |  datetime | not null                |
 
