@@ -6,7 +6,7 @@ Our components are organized as follows:
   * `App`
     (main component goes here)
 
-The following routes, defined in App, will render main components
+The following routes, defined in `App`, will render main components
 
 * `/`
   * `Home`
